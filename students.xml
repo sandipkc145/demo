@@ -1,0 +1,16 @@
+<students>
+<student id="101">
+<name>Sandip</name>
+<Age>20 </Age>
+<math>80</math>
+<science> 92</science>
+</student>
+
+<student id="102">
+<name>Bijay</name>
+<Age>22</Age>
+<math>90</math>
+<science> 52</science>
+</student>
+
+</students>
